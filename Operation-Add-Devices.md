@@ -26,7 +26,7 @@ You can quickly build the device, and also quickly adding when the device was fi
 * Suitable Cases:
     * When starting the many devices from pre built system image with few modification.
 
-### On-demand Full Registration
+### On-demand Full Registration (UNIMPLEMENTED)
 
 You can quickly build the device. 
 
